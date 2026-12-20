@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@yield('title') | Moja kuhinja</title>
+<link rel="stylesheet" href="{{ asset('style.css') }}">
+</head>
+<body>
+<nav><strong>Moja kuhinja</strong><a href="{{ route('recipes.index') }}">Recepti</a><a href="{{ route('categories.index') }}">Kategorije</a></nav>
+<main>
+@if(session('success'))<p role="status">{{ session('success') }}</p>@endif
+@error('category')<p role="alert">{{ $message }}</p>@enderror
+<h1>@yield('title')</h1>
+@yield('content')
+</main>
+</body>
+</html>
