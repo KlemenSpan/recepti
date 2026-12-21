@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>@yield('title') | Moja kuhinja</title>
-<link rel="stylesheet" href="{{ asset('style.css') }}">
+<title>@yield('title') | Spletni recepti</title>
+<link rel="stylesheet" href="{{ asset('style.css') . '?v=2' }}">
 </head>
 <body>
-<nav><strong>Moja kuhinja</strong><a href="{{ route('recipes.index') }}">Recepti</a><a href="{{ route('categories.index') }}">Kategorije</a></nav>
+<nav><strong>Spletni recepti</strong><a href="{{ route('recipes.index') }}">Recepti</a><a href="{{ route('categories.index') }}">Kategorije</a></nav>
 <main>
 @if(session('success'))<p role="status">{{ session('success') }}</p>@endif
 @error('category')<p role="alert">{{ $message }}</p>@enderror

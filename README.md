@@ -1,4 +1,4 @@
-# Moja kuhinja
+# Spletni recepti
 
 V WSL odpri mapo projekta. Za že pripravljeno namestitev zaženi `php artisan serve --port=8010` in odpri http://127.0.0.1:8010/recipes.
 
